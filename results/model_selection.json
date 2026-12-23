@@ -1,0 +1,34 @@
+{
+  "selection_metric": "validation macro_f1 (karar eşiği doğrulamada ayarlı), 3 tohum ortalaması; A yapılandırması için doğrulama kaybı",
+  "test_used_for_selection": false,
+  "A": {
+    "selected": "A Scratch LSTM",
+    "selected_config": {
+      "input_size": 15,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "dropout": 0.2,
+      "learning_rate": 0.0002
+    },
+    "rule": "8 rastgele LSTM yapılandırması arasından doğrulama kaybı en düşük olan (lstm_hyperparameter_search.csv)",
+    "note": "GRU, 1D-CNN ve TCN farklı mimari karşılaştırmalarıdır; araştırma sorusu aynı LSTM mimarisiyle sıfırdan eğitim ve aktarım öğrenmesini karşılaştırdığı için A adayı değildir. GRU doğrulama Macro-F1: 0.5088."
+  },
+  "B": {
+    "candidates": {
+      "B1 Frozen Transfer LSTM": {
+        "validation_macro_f1_mean": 0.5092690391261925,
+        "validation_macro_f1_std": 0.0017418494918911393
+      },
+      "B2 Finetuned Transfer LSTM": {
+        "validation_macro_f1_mean": 0.5067013639422545,
+        "validation_macro_f1_std": 0.0030668145891693216
+      },
+      "B3 Full Finetuned Transfer LSTM": {
+        "validation_macro_f1_mean": 0.5081789075338471,
+        "validation_macro_f1_std": 0.002739805631182995
+      }
+    },
+    "selected": "B1 Frozen Transfer LSTM",
+    "rule": "En yüksek doğrulama Macro-F1 ortalaması"
+  }
+}

@@ -1,0 +1,5 @@
+model,target,error_rate,sample_count,class_name
+A Scratch LSTM,0,0.40340099715099714,11232,Düşüş/Aynı
+A Scratch LSTM,1,0.5960982658959537,12456,Yükseliş
+B1 Frozen Transfer LSTM,0,0.41212606837606836,11232,Düşüş/Aynı
+B1 Frozen Transfer LSTM,1,0.5846981374438022,12456,Yükseliş

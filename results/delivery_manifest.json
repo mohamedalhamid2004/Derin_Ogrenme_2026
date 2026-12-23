@@ -1,0 +1,24 @@
+{
+  "notebooks": [
+    "MOHAMED_ALHAMID_23040301128_EBRAR_ÇAPAR_23040301113_FinSight_AI_FET312_1.ipynb",
+    "MOHAMED_ALHAMID_23040301128_EBRAR_ÇAPAR_23040301113_FinSight_AI_FET312_2.ipynb",
+    "EBRAR_ÇAPAR_23040301113_MOHAMED_ALHAMID_23040301128_FinSight_AI_FET312_3.ipynb",
+    "EBRAR_ÇAPAR_23040301113_MOHAMED_ALHAMID_23040301128_FinSight_AI_FET312_4.ipynb"
+  ],
+  "required_outputs": [
+    "final_test_seed_results.csv",
+    "final_test_summary.csv",
+    "final_comparison_table.csv",
+    "model_selection.json",
+    "transfer_learning_conclusion.json",
+    "README.md",
+    "requirements.txt",
+    "MOHAMED_ALHAMID_23040301128_EBRAR_ÇAPAR_23040301113_FinSight_AI_FET312_ProjectReport.pdf",
+    "MOHAMED_ALHAMID_23040301128_EBRAR_ÇAPAR_23040301113_FinSight_AI_FET312_Presentation.mp4"
+  ],
+  "selected_models": {
+    "A": "A Scratch LSTM",
+    "B": "B1 Frozen Transfer LSTM"
+  },
+  "delivery_policy": "GitHub ve ALMS; tek ZIP; her ekip üyesi ayrı yükler."
+}

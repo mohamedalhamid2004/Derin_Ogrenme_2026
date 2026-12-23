@@ -1,0 +1,11 @@
+Kontrol,Sonuç,Açıklama
+Özellik-hedef eşleşmesi,True,Satır sayıları eşit.
+Sonlu özellikler,True,NaN veya sonsuz değer yok.
+İkili hedef,True,Hedef yalnızca 0 ve 1.
+Kaynak-hedef ayrımı,True,Hisse kümeleri ayrık.
+Hedef tarihi,True,Hedef girdi tarihinden sonra.
+Tekrarlanan kayıt,True,Tarih-hisse tekrarı yok.
+Sekans hisse bütünlüğü,True,Sekanslar farklı hisseler arasında geçmiyor.
+Tekrarlanan sekans,True,Her bitiş indeksi tek grupta.
+Kronolojik bölünme,True,"Eğitim, doğrulama ve test dönemleri çakışmıyor."
+Ön eğitim verisi testten ayrık,True,Ön eğitim yalnızca kaynak eğitim sekanslarını kullanır: hisseleri hedef test hisselerinden ayrıktır ve hedef tarihleri hedef test döneminden önce biter.

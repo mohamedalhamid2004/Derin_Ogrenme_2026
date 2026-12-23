@@ -1,0 +1,11 @@
+# Asgari liste. Google Colab'da torch, numpy, pandas, scikit-learn, scipy, matplotlib, joblib, tabulate hazır gelir.
+# Son çalıştırma ortamı (CPU, Python 3.12.16): torch 2.15.0, numpy 2.5.5, pandas 3.1.2, scikit-learn 1.10.0
+torch
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+joblib
+tabulate
+kagglehub

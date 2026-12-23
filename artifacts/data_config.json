@@ -1,0 +1,28 @@
+{
+  "feature_columns": [
+    "return_1d",
+    "return_5d",
+    "return_10d",
+    "gap_return",
+    "intraday_return",
+    "high_low_range",
+    "sma_5_ratio",
+    "sma_10_ratio",
+    "sma_20_ratio",
+    "volatility_5d",
+    "volatility_10d",
+    "log_volume",
+    "volume_log_change",
+    "volume_ma_5_ratio",
+    "rsi_14"
+  ],
+  "sequence_length": 30,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "source_symbol_count": 373,
+  "target_symbol_count": 94,
+  "test_status": "locked"
+}

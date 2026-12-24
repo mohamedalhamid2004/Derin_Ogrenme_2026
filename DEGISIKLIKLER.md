@@ -60,3 +60,10 @@ Yeni protokolle tohumlar arası değişkenlik belirgin biçimde azaldı (test Ma
 2. Notebook dosya adlarındaki bozuk karakter "Ç" olarak düzeltildi; `.ipynb_checkpoints` kaldırıldı.
 3. README'deki `inference_mode` ifadesi `no_grad` olarak düzeltildi; `requirements.txt` ortam notu son koşuya göre güncellendi.
 4. Rapor: doğrulama kaybı ifadeleri, Tablo B1 notu, lojistik regresyon yakınsama notu ve Şekil 4 çizimi düzeltildi.
+
+---
+# 6. tur: teslim düzeni (yeniden eğitim yapılmadı; sonuçlar aynı)
+
+1. Bütün teslim dosyaları yönergedeki ad kalıbına çevrildi; grup adı NYSEYonTahmini olarak eşitlendi. NB1 ve NB4 içindeki dosya adları ile `delivery_manifest.json` güncellendi; kayıtlı hücre çıktılarında eski klasör yolu görünür.
+2. Rapor: sınıf dengesi grafiği Ek D'ye taşındı (Şekil D2), ana metin şekilleri yeniden numaralandı.
+3. PowerPoint sunumu, MP4 video ve `veri_seti/` klasörü eklendi.

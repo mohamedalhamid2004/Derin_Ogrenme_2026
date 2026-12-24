@@ -28,10 +28,10 @@ Notebook'lar **1 → 2 → 3 → 4** sırasıyla, baştan sona çalıştırılı
 
 | # | Dosya | İş |
 |---|---|---|
-| 1 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_1.ipynb` | Veri hazırlama, EDA, ölçekleme, sekans indeksleri, bütünlük denetimi (10 kontrol) |
-| 2 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_2.ipynb` | Çoğunluk sınıfı, LSTM rastgele araması (8 deneme), A modeli, GRU, A için adım adım büyütme (ablation) |
-| 3 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_3.ipynb` | Lojistik regresyon, 1D-CNN, TCN, kaynak ön eğitimi, B1, B2, **B3** |
-| 4 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_4.ipynb` | Doğrulamayla en iyi A/B seçimi, tek seferlik test, **birleşik karşılaştırma tablosu**, bootstrap güven aralıkları, hata analizi |
+| 1 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_1.ipynb` | Veri hazırlama, EDA, ölçekleme, sekans indeksleri, bütünlük denetimi (10 kontrol) |
+| 2 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_2.ipynb` | Çoğunluk sınıfı, LSTM rastgele araması (8 deneme), A modeli, GRU, A için adım adım büyütme (ablation) |
+| 3 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_3.ipynb` | Lojistik regresyon, 1D-CNN, TCN, kaynak ön eğitimi, B1, B2, **B3** |
+| 4 | `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_4.ipynb` | Doğrulamayla en iyi A/B seçimi, tek seferlik test, **birleşik karşılaştırma tablosu**, bootstrap güven aralıkları, hata analizi |
 
 Klasörler: `artifacts/` (ölçekleyici, indeksler, yapılandırmalar), `models/` (checkpoint'ler), `results/` (CSV/JSON), `figures/` (grafikler).
 
@@ -90,14 +90,14 @@ Aktarım öğrenmesi **tutarlı yönde ama pratikte anlamsız** bir iyileşme sa
 - Modellerin yeniden eğitimi tek bir oturumda, GPU olmadan (CPU) yapılmıştır; bu yüzden süreler birbirleriyle karşılaştırılabilir. `artifacts/environment_info.json` veri hazırlama ortamını, `requirements.txt` yeniden eğitimde kullanılan sürümleri gösterir.
 - Notebook'lar yerel koşuda `NUM_WORKERS` ortam değişkeniyle (varsayılan 2) DataLoader işçi sayısını ayarlayabilir.
 - 2.–4. notebook'lar 1. notebook'un ürettiği `artifacts/` çıktılarından çalışır; son koşuda bu çıktılar da yeniden üretildi.
-- Rapor: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_ProjectReport.pdf`
-- Sunum: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_Presentation.pptx`
-- Sunum videosu: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_Presentation.mp4` ve https://youtu.be/KNEoxMh-C-E
-- Veri seti: `veri_seti/` (kaynak ve lisans: `veri_seti/README.md`)
+- Rapor: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_ProjectReport.pdf`
+- Sunum: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_Presentation.pptx`
+- Sunum videosu: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_Presentation.mp4` ve https://youtu.be/KNEoxMh-C-E
+- Veri seti: `data/` klasörü. Kaynak: D. Gawlik, New York Stock Exchange, Kaggle `dgawlik/nyse` (sürüm 3, CC0); kullanılan dosya `prices-split-adjusted.csv`. 1. notebook aynı veriyi `kagglehub` ile kendisi de indirir.
 
 
 ## Dosya adlandırma
-Bütün teslim dosyaları aynı kalıbı kullanır: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_<numara veya tür>`. Grup adı NYSEYonTahmini, proje adı FinSight AI'dır. 1. ve 2. not defteri Mohamed Alhamid'in, 3. ve 4. not defteri Ebrar Çapar'ın sorumluluğundadır (Proje Önerisi, "Planlanan sorumluluklar").
+Bütün teslim dosyaları aynı kalıbı kullanır: `MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_<numara veya tür>`. Grup adı FinSight AI'dır. 1. ve 2. not defteri Mohamed Alhamid'in, 3. ve 4. not defteri Ebrar Çapar'ın sorumluluğundadır (Proje Önerisi, "Planlanan sorumluluklar").
 
 ## Proje Önerisi ile uyum ve sapmalar
 | Konu | Öneride | Uygulamada |

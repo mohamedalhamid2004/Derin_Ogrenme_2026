@@ -1,9 +1,9 @@
 {
   "notebooks": [
-    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_1.ipynb",
-    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_2.ipynb",
-    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_3.ipynb",
-    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_4.ipynb"
+    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_1.ipynb",
+    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_2.ipynb",
+    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_3.ipynb",
+    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_4.ipynb"
   ],
   "required_outputs": [
     "final_test_seed_results.csv",
@@ -13,8 +13,8 @@
     "transfer_learning_conclusion.json",
     "README.md",
     "requirements.txt",
-    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_ProjectReport.pdf",
-    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_NYSEYonTahmini_FET312_Presentation.mp4"
+    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_ProjectReport.pdf",
+    "MohamedAlhamid_23040301128_EbrarCapar_23040301113_FinSight_AI_FET312_Presentation.mp4"
   ],
   "selected_models": {
     "A": "A Scratch LSTM",

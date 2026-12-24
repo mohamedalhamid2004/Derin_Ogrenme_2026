@@ -64,6 +64,6 @@ Yeni protokolle tohumlar arası değişkenlik belirgin biçimde azaldı (test Ma
 ---
 # 6. tur: teslim düzeni (yeniden eğitim yapılmadı; sonuçlar aynı)
 
-1. Bütün teslim dosyaları yönergedeki ad kalıbına çevrildi; grup adı NYSEYonTahmini olarak eşitlendi. NB1 ve NB4 içindeki dosya adları ile `delivery_manifest.json` güncellendi; kayıtlı hücre çıktılarında eski klasör yolu görünür.
+1. Bütün teslim dosyaları yönergedeki ad kalıbına çevrildi; grup adı bütün dosyalarda FinSight AI olarak eşitlendi. NB1 ve NB4 içindeki dosya adları ile `delivery_manifest.json` güncellendi; kayıtlı hücre çıktılarında eski klasör yolu görünür.
 2. Rapor: sınıf dengesi grafiği Ek D'ye taşındı (Şekil D2), ana metin şekilleri yeniden numaralandı.
-3. PowerPoint sunumu, MP4 video ve `veri_seti/` klasörü eklendi.
+3. PowerPoint sunumu, MP4 video ve veri seti (`data/`) eklendi.
